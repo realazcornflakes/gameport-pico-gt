@@ -61,7 +61,8 @@ class AppUpdater @Inject constructor(
     private val installedCode: Long = info.longVersionCode
 
     /** A development build (signed with the shared debug key) is not offered releases: Android would refuse them. */
-    val canUpdateInPlace: Boolean = context.applicationInfo.flags and ApplicationInfo.FLAG_DEBUGGABLE == 0
+    val canUpdateInPlace: Boolean = context.packageName == "app.gameport" &&
+        context.applicationInfo.flags and ApplicationInfo.FLAG_DEBUGGABLE == 0
 
     private val _state = MutableStateFlow(restore())
     val state: StateFlow<AppUpdateState> = _state.asStateFlow()
