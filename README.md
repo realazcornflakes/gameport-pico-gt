@@ -1,5 +1,7 @@
 # GamePort
 
+**Original Pico 4 owners:** This unofficial preview adds a Gorilla Tag graphics fix to GamePort 0.9.5. See the [setup instructions, test results and undo steps](docs/PICO4-GORILLA-TAG.md). The project links below describe upstream GamePort.
+
 [![CI](https://github.com/gameport-project/gameport-app/actions/workflows/ci.yml/badge.svg)](https://github.com/gameport-project/gameport-app/actions/workflows/ci.yml)
 [![Latest release](https://img.shields.io/github/v/release/gameport-project/gameport-app?label=release)](https://github.com/gameport-project/gameport-app/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/gameport-project/gameport-app/total?label=downloads)](https://github.com/gameport-project/gameport-app/releases)

@@ -8,7 +8,7 @@ android {
     namespace = "app.gameport"
 
     defaultConfig {
-        applicationId = "app.gameport"
+        applicationId = "app.gameport.picogt"
         versionCode = 905
         versionName = "0.9.5"
         // The CI names an alpha build "<version>-alpha.<n>": the number stays the release's, the name tells the build apart in a report.

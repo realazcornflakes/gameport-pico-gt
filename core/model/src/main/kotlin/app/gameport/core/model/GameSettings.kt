@@ -125,7 +125,7 @@ object RenamedPackages {
     fun isOurs(packageName: String): Boolean = packageName.startsWith(PREFIX)
 
     // A part of a package name cannot begin with a digit, so the app id follows a letter.
-    private const val PREFIX = "com.gameport.g"
+    private const val PREFIX = "com.gameportpicogt.g"
 }
 
 /**
